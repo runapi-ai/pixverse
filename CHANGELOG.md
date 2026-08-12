@@ -1,5 +1,11 @@
 # Changelog
 
+## [v0.1.3](https://github.com/runapi-ai/pixverse/releases/tag/v0.1.3) - 2026-08-12
+
+### Changed
+- Generate the pixverse skill from the shared RunAPI recipe with contract-discovered request rules and task behavior, direct local media inputs, complete result verification, and bounded recovery.
+
+
 ## [v0.1.2](https://github.com/runapi-ai/pixverse/releases/tag/v0.1.2) - 2026-08-10
 
 ### Changed
