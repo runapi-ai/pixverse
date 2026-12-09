@@ -62,7 +62,7 @@ const url = result.videos[0].url;
 - Product docs: https://runapi.ai/docs/api/pixverse/text-to-video
 - SDK docs: https://runapi.ai/docs/resources/sdks
 - SDK repository: https://github.com/runapi-ai/pixverse-sdk
-- Pricing and rate limits: https://runapi.ai/models/pixverse/pixverse-v6
+- Pricing and rate limits: https://runapi.ai/models/pixverse
 - Provider comparison: https://runapi.ai/providers/pixverse
 - Browse all RunAPI models and skills: https://runapi.ai/models
 
